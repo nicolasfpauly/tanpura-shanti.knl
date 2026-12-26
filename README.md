@@ -8,7 +8,7 @@ an Om and a ghee lamp.
 
 ## Shanti 0.8.0-beta2 · Orbite
 
-[Download shanti.knl](https://raw.githubusercontent.com/nicolasfpauly/tanpura-shanti/codex/initial-backup/shanti.knl) · [Source, tests and build instructions](native-shanti-0.8.0-beta2/README.md) · [Previous release](https://github.com/nicolasfpauly/tanpura-shanti/releases/tag/v0.7.2-rc1)
+[Download shanti.knl](https://raw.githubusercontent.com/nicolasfpauly/tanpura-shanti.knl/codex/initial-backup/shanti.knl) · [Source, tests and build instructions](native-shanti-0.8.0-beta2/README.md) · [Previous release](https://github.com/nicolasfpauly/tanpura-shanti.knl/releases/tag/v0.7.2-rc1)
 
 - Six independent voices with a lighter string and vocal engine. Green adds slow movement to the upper harmonics and a second singing voice.
 - Turn Red past 95% for a soft, anticlockwise trail across the screen. Tilt the OP-1 to steer it. The original type and artwork stay sharp.
@@ -17,7 +17,7 @@ an Om and a ghee lamp.
 **Updating in Kennel** • Back up your sounds first. If Kennel reports a name conflict, remove the previous `shanti.knl` plugin, refresh the inventory, then install the new file. Keep your presets. The engine ID remains `shanti`, though the timbre has changed.
 
 The engine and filename are now **shanti**. The
-[28-preset ZIP](https://github.com/nicolasfpauly/tanpura-shanti/releases/download/v0.7.2-rc1/Shanti-presets-28.zip) contains the supplied
+[28-preset ZIP](https://github.com/nicolasfpauly/tanpura-shanti.knl/releases/download/v0.7.2-rc1/Shanti-presets-28.zip) contains the supplied
 sounds converted to that engine name. Existing Shanti presets already work;
 no reinstall is needed. Seven of the latest eight presets use the Hundekraft
 reverb (Kali); `corde nue` is dry. This archive does not include personal edits
@@ -42,7 +42,7 @@ for one. Faster turns use the firmware’s accelerated deltas. For a vocal sweep
 raise Red, centre White and modulate the white synth parameter with a slow
 bipolar LFO. The 25–75% white range reaches all three phonemes. Tilt steers the trails.
 
-[Earlier builds and experiments](https://github.com/nicolasfpauly/tanpura-shanti/tree/archive/pre-dev3)
+[Earlier builds and experiments](https://github.com/nicolasfpauly/tanpura-shanti.knl/tree/archive/pre-dev3)
 are archived on their own branch. See the [licence](LICENSE), [notice](NOTICE)
 and [Kolam Maker licence](LICENSE-KOLAM-MAKER).
 
