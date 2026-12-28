@@ -18,6 +18,12 @@ Hold Shift for fine adjustment. Turn orange past 95% and tilt the OP-1 to steer 
 
 Back up your sounds. If the name conflicts, remove the previous plugin, keep your presets and install the new file.
 
+## Source
+
+[Shanti 0.8.0 beta 2](native-shanti-0.8.0-beta2/shanti) · [Build and host checks](native-shanti-0.8.0-beta2/README.md) · [Third-party credits](LICENSE-KOLAM-MAKER)
+
+The published binary used the HK 3.3.2 SDK and Blackfin GCC 7.3.0. GCC 13.3.0 produces a different binary. The rc2 and rc4 folders are older snapshots.
+
 ## Credits
 
 Nicolas Franck Pauly · [Kolam Maker licence](LICENSE-KOLAM-MAKER) · [Licence](LICENSE) · [Notice](NOTICE)

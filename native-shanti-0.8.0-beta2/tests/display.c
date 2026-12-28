@@ -36,4 +36,5 @@ int main(int argc,char**argv){
  int c=(y<2||y>=158)?0:pixels[(319-x)*256+y-2];
  putchar(c>>11<<3);putchar((c>>5&63)<<2);putchar((c&31)<<3);}
  }}
+ return 0;
 }
