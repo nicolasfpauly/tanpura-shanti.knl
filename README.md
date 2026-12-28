@@ -1,8 +1,6 @@
 # Shanti
 
-Shanti is a six-voice plucked-string and vocal synth for the **original OP-1**
-with **Hundekraft 3.3.2**. The screen combines a procedural kolam, a rice bowl,
-an Om and a ghee lamp.
+Six voices of plucked strings and vocals. OP-1 original · Hundekraft 3.3.2
 
 [Open the Shanti page and kolam generator](index.html). If viewing the source on GitHub, download the repository to open the interactive page locally.
 
@@ -10,9 +8,7 @@ an Om and a ghee lamp.
 
 [Download shanti.knl](https://raw.githubusercontent.com/nicolasfpauly/tanpura-shanti.knl/codex/initial-backup/shanti.knl) · [Source, tests and build instructions](native-shanti-0.8.0-beta2/README.md) · [Previous release](https://github.com/nicolasfpauly/tanpura-shanti.knl/releases/tag/v0.7.2-rc1)
 
-- Six independent voices with a lighter string and vocal engine. Green adds slow movement to the upper harmonics and a second singing voice.
-- Turn Red past 95% for a soft, anticlockwise trail across the screen. Tilt the OP-1 to steer it. The original type and artwork stay sharp.
-- In host benchmarks, the default sound took 24% less audio processing time at four notes and 27% less at six. These measurements exclude graphics and firmware. Please report any clicks with your firmware version, preset and chord.
+Turn green for harmonics. Push red past 95% and tilt the OP-1 to steer the trail.
 
 **Updating in Kennel** • Back up your sounds first. If Kennel reports a name conflict, remove the previous `shanti.knl` plugin, refresh the inventory, then install the new file. Keep your presets. The engine ID remains `shanti`, though the timbre has changed.
 
@@ -45,4 +41,3 @@ bipolar LFO. The 25–75% white range reaches all three phonemes. Tilt steers th
 [Earlier builds and experiments](https://github.com/nicolasfpauly/tanpura-shanti.knl/tree/archive/pre-dev3)
 are archived on their own branch. See the [licence](LICENSE), [notice](NOTICE)
 and [Kolam Maker licence](LICENSE-KOLAM-MAKER).
-
