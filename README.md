@@ -1,8 +1,15 @@
 # Shanti
 
+## Beta 35 review
+
+Original OP-1 · HK 3.4 beta 35 · Blackfin GCC 7.3.0. Local SDK checks only. Hardware testing pending.
+
+- [shanti.knl](shanti.knl?raw=true) · 302,702 bytes of RAM
+
+
 Six voices of plucked strings and vocals.
 
-0.8.0 beta 2 · HK 3.3.2 · OP-1 original
+0.8.0 beta 3 · HK 3.4 beta 35 · OP-1 original
 
 [Download shanti.knl](shanti.knl?raw=true) · [Guide](https://nicolasfpauly.github.io/Qennel/knl/#shanti) · [Kolam Maker](index.html)
 
@@ -20,9 +27,9 @@ Back up your sounds. If the name conflicts, remove the previous plugin, keep you
 
 ## Source
 
-[Shanti 0.8.0 beta 2](native-shanti-0.8.0-beta2/shanti) · [Build and host checks](native-shanti-0.8.0-beta2/README.md) · [Third-party credits](LICENSE-KOLAM-MAKER)
+[Shanti 0.8.0 beta 3](native-shanti-0.8.0-beta3/shanti) · [Build and host checks](native-shanti-0.8.0-beta3/README.md) · [Third-party credits](LICENSE-KOLAM-MAKER)
 
-The published binary used the HK 3.3.2 SDK and Blackfin GCC 7.3.0. GCC 13.3.0 produces a different binary. The rc2 and rc4 folders are older snapshots.
+The review binary uses the HK 3.4 beta 35 SDK and Blackfin GCC 7.3.0. GCC 13.3.0 produces a different binary. The rc2 and rc4 folders are older snapshots.
 
 ## Credits
 
